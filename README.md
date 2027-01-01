@@ -1,4 +1,4 @@
-# aurelia-birthday# AURELIA 🌌
+# AURELIA 🌌
 
 A little birthday surprise for a special friend.
 
